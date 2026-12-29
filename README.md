@@ -4,7 +4,7 @@ Landing page premium, en français, pour **Lumen**, un outil SaaS fictif de pilo
 
 ## Stack
 
-- Next.js 14 (App Router) et TypeScript strict
+- Next.js 16.5.2 (App Router), React 19.3.0 et TypeScript strict
 - Tailwind CSS et Framer Motion
 - `next/image` et `next/font` (Geist)
 - Validation Zod + React Hook Form
@@ -13,7 +13,7 @@ Landing page premium, en français, pour **Lumen**, un outil SaaS fictif de pilo
 
 ## Prérequis
 
-- Node.js 18.17 ou plus récent
+- Node.js 20.9 ou plus récent (requis par Next.js 16)
 - Un compte Resend et un domaine (ou adresse) d’expédition vérifié
 
 ## Installation
@@ -81,4 +81,5 @@ Les préversions Vercel héritent des variables Preview. Pensez à y renseigner 
 - Navigation clavier, labels de formulaire, accordéon FAQ avec `aria-expanded`
 - Animations au scroll via Framer Motion, désactivées si `prefers-reduced-motion`
 - Images `next/image`, police Geist en `display: swap`
+- Liens internes via `next/link` avec `prefetch="navigation"` (API réelle de Next.js 16.5.2)
 - Objectif Lighthouse : scores supérieurs à 95 sur une build de production

@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { SiteLink } from "@/components/site-link";
 
 /** Hero au-dessus de la ligne de flottaison : pas de lazy-load, image prioritaire. */
 export function Hero() {
@@ -18,18 +19,18 @@ export function Hero() {
             sans réunion de trop.
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-            <a
+            <SiteLink
               href="#contact"
               className="inline-flex items-center justify-center rounded-full bg-navy px-6 py-3 text-sm font-medium text-ivory-50 shadow-card transition hover:-translate-y-0.5 hover:bg-navy-deep hover:shadow-glow"
             >
               Démarrer l’essai gratuit
-            </a>
-            <a
+            </SiteLink>
+            <SiteLink
               href="#tarifs"
               className="inline-flex items-center justify-center rounded-full border border-ivory-200 bg-white px-6 py-3 text-sm font-medium text-navy transition hover:-translate-y-0.5 hover:border-gold/50 hover:shadow-card"
             >
               Voir les tarifs
-            </a>
+            </SiteLink>
           </div>
           <p className="mt-4 text-sm text-ink-faint">
             14 jours d’essai · Sans carte bancaire · Mise en place en 10 minutes

@@ -1,3 +1,4 @@
+import { SiteLink } from "@/components/site-link";
 import { navLinks } from "@/lib/site";
 
 /** Pied de page complet. */
@@ -23,9 +24,9 @@ export function Footer() {
           <ul className="mt-4 space-y-2 text-sm text-ivory-200">
             {navLinks.map((link) => (
               <li key={link.href}>
-                <a href={link.href} className="transition hover:text-gold-light">
+                <SiteLink href={link.href} className="transition hover:text-gold-light">
                   {link.label}
-                </a>
+                </SiteLink>
               </li>
             ))}
           </ul>
@@ -35,19 +36,19 @@ export function Footer() {
           <p className="text-sm font-semibold text-ivory-50">Légal</p>
           <ul className="mt-4 space-y-2 text-sm text-ivory-200">
             <li>
-              <a href="#contact" className="transition hover:text-gold-light">
+              <SiteLink href="#contact" className="transition hover:text-gold-light">
                 Mentions légales
-              </a>
+              </SiteLink>
             </li>
             <li>
-              <a href="#contact" className="transition hover:text-gold-light">
+              <SiteLink href="#contact" className="transition hover:text-gold-light">
                 Confidentialité
-              </a>
+              </SiteLink>
             </li>
             <li>
-              <a href="#contact" className="transition hover:text-gold-light">
+              <SiteLink href="#contact" className="transition hover:text-gold-light">
                 CGU
-              </a>
+              </SiteLink>
             </li>
           </ul>
         </div>

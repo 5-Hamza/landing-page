@@ -1,4 +1,5 @@
 import { Reveal } from "@/components/reveal";
+import { SiteLink } from "@/components/site-link";
 
 const plans = [
   {
@@ -92,7 +93,7 @@ export function Pricing() {
                     </li>
                   ))}
                 </ul>
-                <a
+                <SiteLink
                   href="#contact"
                   className={`mt-8 inline-flex items-center justify-center rounded-full px-5 py-3 text-sm font-medium transition hover:-translate-y-0.5 ${
                     plan.featured
@@ -101,7 +102,7 @@ export function Pricing() {
                   }`}
                 >
                   {plan.cta}
-                </a>
+                </SiteLink>
               </article>
             </Reveal>
           ))}
